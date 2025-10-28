@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Oil Painting Stylizer",
+  "description": "An application that uses AI to convert your images into various styles of oil paintings. Upload a photo, select a style, and let the Gemini API transform it into a masterpiece."
+}
